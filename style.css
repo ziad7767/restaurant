@@ -1,0 +1,215 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap");
+
+*{ 
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "poppins",serif;
+}
+body {
+   background-color: #34656D;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: none;
+}
+nav a {
+    display: inline;
+    padding-left: 30px;
+    text-decoration: none;
+    color: #FAEAB1;
+font-size: 1em;
+text-transform: uppercase;
+}
+nav {
+    padding-right: 50px;
+}
+nav a:hover {
+    color: #FAEAB1;
+}
+.logo {
+     padding-left:70px;
+
+}
+.logo a {
+    font-size:3em;
+ color:#FAEAB1;
+}
+.home {
+     width: 100%;
+ min-height: 100vh;
+ display: flex;
+ align-items: center;
+ background: url(99-films-FS89E75gv04-unsplash.jpg) no-repeat;
+background-size: cover;
+border-radius: 50px;
+box-shadow: 6px 5px rgba( 1 1 1 / 15%) ;
+}
+.hero h2 {
+    color:#FAEAB1;
+    padding-left: 4em;
+    font-size: 2.8em;
+}
+.hero p {
+    padding-left: 10em;
+    font-size: 1.1em;
+    color: #34656D;
+}
+.order a {
+    text-decoration: none;
+    background-color:#34656D ;
+    padding: 20px;
+    font-size: 1.1em;
+    border-radius: 15px;
+    letter-spacing: 1px;
+    color:wheat ;
+     transition:  0.5s ease;
+}
+.order:hover {
+    transform: scale(1.1) ;
+}
+.order {
+    margin-top: 50px;
+    padding-left: 13em;
+     transition:  0.5s ease;
+} 
+.order a:hover {
+    background-color: azure;
+}
+.hero {
+    padding-top: 1em;
+    padding-left: 1em;
+
+}
+.ttr {
+    font-size: 1.5em;
+    padding-left: 30em;
+    color:wheat;
+}
+ h2 {
+    text-transform: uppercase;
+}
+.card p {
+    padding-left: 10px;
+}
+.imgt img {
+    border-radius: 15px;
+    max-width: 21em;
+}
+.imge img {
+    max-width:21em;
+    border-radius: 15px;
+}
+.card {
+    background-color: #334443;
+    width: 21em;
+    border: 1px solid #334443;
+    border-radius: 15px;
+    transition: 0.7s ease;
+    margin: 15px;
+    align-self: center;
+    box-shadow: 2px 2px rgba( 1 1 1 / 11%) ;
+}
+.prag p {
+    list-style: 1px;
+    color: #34656D;
+}
+.name a {
+text-decoration: none;
+color: wheat ;
+font-size: 1.2em;
+letter-spacing: 1px;
+}
+.card:hover {
+    transform: scale(1.1);
+}
+.name {
+padding-left: 8em;
+} 
+.name a:hover {
+    color: aliceblue;
+}
+.core {
+    display: flex;
+justify-content: center;
+flex-wrap: wrap;
+}
+.xxs a {
+text-decoration: none;
+color: #FAEAB1 ;
+font-size: 1.2em;
+}
+.xxs {
+    padding-left: 8.5em;
+}
+.xxs a:hover {
+    color:aliceblue;
+}
+.ziad a  {
+    text-decoration: none;
+color: #FAEAB1 ;
+font-size: 1.2em;
+letter-spacing: 1px;
+}
+.ziad {
+    padding-left: 5em;
+}
+.zizo a {
+   text-decoration: none;
+color: #FAEAB1 ;
+font-size: 1.2em;
+}
+.zizo {
+    padding-left: 8em;
+}
+.dda a {
+        text-decoration: none;
+color: #FAEAB1 ;
+font-size: 1.2em;
+letter-spacing: 1px;
+}
+.dda {
+    padding-left: 5.5em;
+}
+.ziad a:hover {
+    color:aliceblue;
+}
+.zizo a:hover {
+    color:aliceblue;
+}
+.dda a:hover {
+    color:aliceblue;
+}
+.a h2 {
+    margin-left: 28em;
+    color: #FAEAB1;
+    letter-spacing: 1px;
+}
+.ziadd h3 {
+    margin-left: 8em;
+    color: #FAEAB1;
+    letter-spacing: 1px;
+    font-size: 1.3em;
+     margin-top: 3em;
+     text-shadow: 1px 1px rgba( 1 1 1 / 11%);
+}
+.pragraf p {
+    margin-left: 9em;
+    color: #334443;
+     text-shadow: 1px 1px rgba( 1 1 1 / 11%);
+}
+.icons  {
+    margin-left: 9em;
+}
+.icons a {
+    padding-left: 12px;
+    color: #fff;
+    font-size: 2em;
+}
+.icons a:hover {
+    color: #334443;
+}
+.pragraf p {
+    line-height: 1.7;
+}
